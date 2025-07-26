@@ -13,13 +13,14 @@ This repository packages [wii-u-gc-adapter](https://github.com/ToadKing/wii-u-gc
 
 ## Installation
 
-First, these instructions will be easier if you are able to open this page in a browser. I recommend Firefox, available from the Discover store in Desktop mode. The installation will also be easier if you have an external keyboard and mouse, but it should be possible to complete it without them.
+This installation will be easier if you have an external keyboard and mouse, but it should be possible to complete it without them.
 
-On your Steam Deck, enter Desktop Mode and open Konsole, the terminal program. Then run the following command to install and enable the driver:
-
+On your Steam Deck, enter Desktop Mode and open a browser (the Firefox icon will prompt you to install it you haven't done so yet). Navigate to this page (github.com/MageJohn/steam-deck-gc-adapter) and copy the following line: 
 ```sh
 curl -L "https://github.com/MageJohn/steam-deck-gc-adapter/releases/latest/download/bootstrap.sh" | bash
 ```
+
+Now open Konsole, the terminal program, paste the line, and press enter. This will install and enable the driver.
 
 When it finishes, it will print instructions on setting up the controller with Steam so the buttons are correctly mapped. Once this is complete, you can go back into Gaming mode and test it out!
 
